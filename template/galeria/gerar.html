@@ -1,0 +1,93 @@
+{% extends 'galeria/base.html'%}
+{% load static %}
+{% block content %}
+
+<main class="principal">
+    <main class="principal" style="min-height: 80vh;">
+    <section class="menu-lateral">
+        <nav class="menu-lateral__navegacao">
+
+            <a href="{% url 'index' %}">
+                <img src="{% static '/assets/Ícones/1x/Home - inativo.png' %}">
+                Home
+            </a>
+
+            <a href="{% url 'populares' %}">
+                <img src="{% static '/assets/Ícones/1x/Mais vistas - inativo.png' %}">
+                Mais vistas
+            </a>
+
+            <a href="{% url 'noticias' %}">
+                <img src="{% static '/assets/Ícones/1x/Novas - inativo.png' %}">
+                Novas
+            </a>
+
+            <a href="{% url 'gerar' %}">
+                <img src="{% static '/assets/Ícones/1x/Surpreenda-me - ativo.png' %}">
+                Surpreenda-me
+            </a>
+
+        </nav>
+    </section>
+
+        </nav>
+    </section>
+
+    <!-- CONTEÚDO -->
+    <section class="conteudo">
+
+        <h2 class="cards__titulo" style="font-family: 'Ubuntu', sans-serif;">
+            Imagem Aleatória 
+        </h2>
+
+        <!-- IMAGEM -->
+        <div style="text-align: left; margin-top: 20px;">
+
+            <img id="imagem-random"
+                 src="{% static 'assets/imagens/aleatoria/clique.jpg' %}"
+                 style="width: 500px; border-radius: 10px;">
+
+            <br><br>
+
+            <!-- BOTÃO -->
+            <button onclick="trocarImagem()"
+                    style="padding: 10px 20px; font-size: 16px; cursor: pointer; border-radius: 8px;">
+                Gerar imagem aleatória 🎲
+            </button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </section>
+        </main>
+    </div>
+
+
+<!-- SCRIPT -->
+<script>
+function trocarImagem() {
+
+    const imagens = [
+        "{% static 'assets/imagens/aleatoria/image1.png' %}",
+        "{% static 'assets/imagens/aleatoria/image2.png' %}",
+        "{% static 'assets/imagens/aleatoria/image3.png' %}",
+        "{% static 'assets/imagens/aleatoria/image4.png' %}",
+        "{% static 'assets/imagens/aleatoria/stars.png' %}"
+    ];
+
+    const random = Math.floor(Math.random() * imagens.length);
+
+    document.getElementById("imagem-random").src = imagens[random];
+}
+
+</script>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </section>
+        </main>
+    </div>
+
+
+{% endblock %}

@@ -1,0 +1,119 @@
+{% extends 'galeria/base.html'%}
+{% load static %}
+{% block content %}
+
+<main class="principal">
+
+    <!-- MENU LATERAL -->
+    <section class="menu-lateral">
+        <nav class="menu-lateral__navegacao">
+
+            <a href="{% url 'index' %}">
+                <img src="{% static '/assets/Ícones/1x/Home - inativo.png' %}">
+                Home
+            </a>
+
+            <a href="{% url 'populares' %}">
+                <img src="{% static '/assets/Ícones/1x/Mais vistas - ativo.png' %}">
+                Mais vistas
+            </a>
+
+            <a href="{% url 'noticias' %}">
+                <img src="{% static '/assets/Ícones/1x/Novas - inativo.png' %}">
+                Novas
+            </a>
+
+            <a href="{% url 'gerar' %}">
+                <img src="{% static '/assets/Ícones/1x/Surpreenda-me - inativo.png' %}">
+                Surpreenda-me
+            </a>
+
+        </nav>
+    </section>
+
+    
+    <section class="conteudo">
+
+
+ 
+        <section class="galeria">
+            <div class="cards">
+
+                <h2 class="cards__titulo" style="font-family: 'Ubuntu', serif;">
+    Mais Populares
+</h2>
+
+                <ul class="cards__lista">
+
+                    <!-- CARD 1 -->
+                    <li class="card">
+                        <a href="{% url 'imagem' %}">
+                            <img class="card__imagem" src="{% static '/assets/imagens/populares/Foto 1.png' %}">
+                        </a>
+                        <span class="card__tag">🔥 Popular</span>
+                        <div class="card__info">
+                            <p class="card__titulo">Mais visualizada</p>
+                            <div class="card__texto">
+                                <p class="card__descricao">12k visualizações</p>
+                                <span>
+                                    <img src="{% static '/assets/Ícones/1x/favorite_outline.png' %}">
+                                </span>
+                            </div>
+                        </div>
+                    </li>
+
+                    <!-- CARD 2 -->
+                    <li class="card">
+                        <a href="{% url 'imagem' %}">
+                            <img class="card__imagem" src="{% static '/assets/imagens/populares/Foto 2.png' %}">
+                        </a>
+                        <span class="card__tag">🔥 Popular</span>
+                        <div class="card__info">
+                            <p class="card__titulo">Nebulosa - Trend</p>
+                            <div class="card__texto">
+                                <p class="card__descricao">9k visualizações</p>
+                                <span>
+                                    <img src="{% static '/assets/Ícones/1x/favorite_outline.png' %}">
+                                </span>
+                            </div>
+                        </div>
+                    </li>
+
+                    <!-- CARD 3 -->
+                    <li class="card">
+                        <a href="{% url 'imagem' %}">
+                            <img class="card__imagem" src="{% static '/assets/imagens/populares/Foto 3.png' %}">
+                        </a>
+                        <span class="card__tag">🔥 Popular</span>
+                        <div class="card__info">
+                            <p class="card__titulo">Galáxia - Trend</p>
+                            <div class="card__texto">
+                                <p class="card__descricao">8k visualizações</p>
+                                <span>
+                                    <img src="{% static '/assets/Ícones/1x/favorite_outline.png' %}">
+                                </span>
+                            </div>
+                        </div>
+                    </li>
+
+                    <!-- CARD 4 -->
+                    <li class="card">
+                        <a href="{% url 'imagem' %}">
+                            <img class="card__imagem" src="{% static '/assets/imagens/populares/Foto 4.png' %}">
+                        </a>
+                        <span class="card__tag">🔥 Popular</span>
+                        <div class="card__info">
+                            <p class="card__titulo">Espaço profundo - Trend</p>
+                            <div class="card__texto">
+                                <p class="card__descricao">7k visualizações</p>
+                                <span>
+                                    <img src="{% static '/assets/Ícones/1x/favorite_outline.png' %}">
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </section>
+        </main>
+    </div>
+
+{% endblock %}

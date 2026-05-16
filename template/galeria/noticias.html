@@ -1,0 +1,119 @@
+{% extends 'galeria/base.html'%}
+{% load static %}
+{% block content %}
+
+<main class="principal">
+
+    <!-- MENU LATERAL -->
+    <section class="menu-lateral">
+        <nav class="menu-lateral__navegacao">
+
+            <a href="{% url 'index' %}">
+                <img src="{% static '/assets/Ícones/1x/Home - inativo.png' %}">
+                Home
+            </a>
+
+            <a href="{% url 'populares' %}">
+                <img src="{% static '/assets/Ícones/1x/Mais vistas - inativo.png' %}">
+                Mais vistas
+            </a>
+
+            <a href="{% url 'noticias' %}">
+                <img src="{% static '/assets/Ícones/1x/Novas - ativo.png' %}">
+                Novas
+            </a>
+
+            <a href="{% url 'gerar' %}">
+                <img src="{% static '/assets/Ícones/1x/Surpreenda-me - inativo.png' %}">
+                Surpreenda-me
+            </a>
+
+        </nav>
+    </section>
+
+    <!-- CONTEÚDO -->
+    <section class="conteudo">
+
+
+        </section>
+
+        <!-- GALERIA -->
+        <section class="galeria">
+            <div class="cards">
+
+<h2 class="cards__titulo" style="font-family: 'Ubuntu', serif;">
+    Últimas Notícias do Mundo da Astronomia
+</h2>
+                <ul class="cards__lista">
+
+                    <!-- CARD 1 -->
+                    <li class="card">
+                        <a href="{% url 'imagem' %}">
+                            <img class="card__imagem" src="{% static '/assets/imagens/noticias/cometa.png' %}">
+                        </a>
+                        <span class="card__tag">🔥 Popular</span>
+                        <div class="card__info">
+                            <p class="card__titulo">Cometa 3I/ATLAS liberou 70 piscinas olímpicas de água por dia</p>
+                            <div class="card__texto" style="font-size: 21px;">
+                                <p class="card__descricao">Publicado em 15/05/2026 às 08:38</p>
+                                <span>
+                                    <img src="{% static '/assets/Ícones/1x/favorite_outline.png' %}">
+                                </span>
+                            </div>
+                        </div>
+                    </li>
+
+                    <!-- CARD 2 -->
+                    <li class="card">
+                        <a href="{% url 'imagem' %}">
+                            <img class="card__imagem" src="{% static '/assets/imagens/noticias/supernova.png' %}">
+                        </a>
+                        <span class="card__tag">🔥 Popular</span>
+                        <div class="card__info">
+                            <p class="card__titulo">Supernova extremamente brilhante: mistério sobre luz pode ter sido revelado</p>
+                            <div class="card__texto" style="font-size: 21px;">
+                                <p class="card__descricao">Publicado em 13/05/2026 às 03:18</p>
+                                <span>
+                                    <img src="{% static '/assets/Ícones/1x/favorite_outline.png' %}">
+                                </span>
+                            </div>
+                        </div>
+                    </li>
+
+                    <!-- CARD 3 -->
+                    <li class="card">
+                        <a href="{% url 'imagem' %}">
+                            <img class="card__imagem" src="{% static '/assets/imagens/noticias/galaxia-.png' %}">
+                        </a>
+                        <span class="card__tag">🔥 Popular</span>
+                        <div class="card__info">
+                            <p class="card__titulo">Astrônomos capturam imagem mais detalhada já obtida do centro da Via Láctea</p>
+                            <div class="card__texto" style="font-size: 21px;">
+                                <p class="card__descricao">Publicado em 10/05/2026 às 03:13</p>
+                                <span>
+                                    <img src="{% static '/assets/Ícones/1x/favorite_outline.png' %}">
+                                </span>
+                            </div>
+                        </div>
+                    </li>
+
+                    <!-- CARD 4 -->
+                    <li class="card">
+                        <a href="{% url 'imagem' %}">
+                            <img class="card__imagem" src="{% static '/assets/imagens/noticias/nebulosa.png' %}">
+                        </a>
+                        <span class="card__tag">🔥 Popular</span>
+                        <div class="card__info">
+                            <p class="card__titulo">James Webb registra macabra nebulosa com formato de "Crânio Exposto"</p>
+                            <div class="card__texto" style="font-size: 21px;">
+                                <p class="card__descricao">Publicado em 26/02/2026 às 07:43</p>
+                                <span>
+                                    <img src="{% static '/assets/Ícones/1x/favorite_outline.png' %}">
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </section>
+        </main>
+    </div>
+{% endblock %}
