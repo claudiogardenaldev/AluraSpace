@@ -186,19 +186,9 @@ python manage.py runserver 8001
 
 ---
 
-## 🔗 Recursos Django Úteis
-
-- 📚 [Documentação Oficial Django](https://docs.djangoproject.com/)
-- 🎓 [Curso Django na Alura](https://www.alura.com.br/)
-- 🐍 [Documentação Python](https://docs.python.org/3/)
-- 📖 [Django REST Framework](https://www.django-rest-framework.org/)
-
----
-
 ## 📄 Licença
 
 Este projeto é de código aberto e está disponível sob a licença MIT.
 
 ---
 
-**Desenvolvido com ❤️ usando Django - Claudio Gardena Dev**
